@@ -13,7 +13,10 @@
     "prod": "NODE_ENV=production magic build serve --watch src",
     "dev": "magic dev",
     "calls": "calls",
-    "check": "tsc --noEmit"
+    "tsc": "tsc --noEmit",
+    "tsc:test": "tsc --noEmit -p tsconfig.test.json",
+    "lint": "lint",
+    "check": "npm run tsc && npm run tsc:test && npm run lint"
   },
   "main": "src/index.js",
   "types": "types/index.d.ts",
@@ -51,6 +54,7 @@
     "@magic-themes/docs": "0.0.15",
     "@magic/core": "0.0.161",
     "@magic/format": "0.0.79",
+    "@magic/lint": "0.0.5",
     "@magic/test": "0.3.55",
     "typescript": "7.0.2"
   },
