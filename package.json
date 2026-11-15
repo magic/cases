@@ -49,10 +49,10 @@
     "@magic-modules/no-spy": "0.0.9",
     "@magic-modules/pre": "0.0.12",
     "@magic-themes/docs": "0.0.15",
-    "@magic/core": "0.0.159",
-    "@magic/format": "0.0.74",
-    "@magic/test": "0.3.21",
-    "typescript": "6.0.3"
+    "@magic/core": "0.0.161",
+    "@magic/format": "0.0.79",
+    "@magic/test": "0.3.55",
+    "typescript": "7.0.2"
   },
   "author": "Wizards & Witches",
   "license": "AGPL-3.0",
@@ -61,5 +61,8 @@
       "name": "jascha ehrenreich",
       "github": "jaeh"
     }
-  ]
+  ],
+  "allowScripts": {
+    "@swc/core@1.15.47": true
+  }
 }
