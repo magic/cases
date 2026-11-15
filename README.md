@@ -99,6 +99,12 @@ update development dependencies
 
 - update dependencies
 
-##### 0.0.15 - unreleased
+##### 0.0.15
+
+- npm run: add tsc, tsc:test, lint and check commands
+- move tests to typescript
+- update dependencies
+
+##### 0.0.16 - unreleased
 
 ...
