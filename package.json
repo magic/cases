@@ -60,7 +60,7 @@
     "@magic/format": "0.0.79",
     "@magic/lint": "0.0.5",
     "@magic/test": "0.3.55",
-    "typescript": "7.0.2"
+    "typescript": "npm:@typescript/typescript6"
   },
   "engines": {
     "node": ">=14.15.4"
