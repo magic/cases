@@ -1,3 +1,4 @@
+import type { Test } from '@magic/test'
 import cases from '../src/index.js'
 
 export default [
@@ -26,4 +27,4 @@ export default [
     expect: 'WEIRD_CASED_STRING',
     info: 'snakeCaps can convert weird strings',
   },
-]
+] satisfies Test[]

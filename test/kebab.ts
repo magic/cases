@@ -1,3 +1,4 @@
+import type { Test } from '@magic/test'
 import cases from '../src/index.js'
 
 export default [
@@ -37,4 +38,4 @@ export default [
     expect: 'overflow-x',
     info: 'kebab can convert PascalCase strings that end with an upper case character',
   },
-]
+] satisfies Test[]
