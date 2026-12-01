@@ -1,4 +1,5 @@
 import { version } from '@magic/test'
+
 import cases from '../src/index.js'
 
 const spec = {
