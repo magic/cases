@@ -1,6 +1,6 @@
 {
   "name": "@magic/cases",
-  "version": "0.0.15",
+  "version": "0.0.16",
   "description": "convert between camelCase, PascalCase, snake_case, and kebab-case.",
   "keywords": [
     "camel",
