@@ -56,10 +56,10 @@
     "@magic-modules/no-spy": "0.0.9",
     "@magic-modules/pre": "0.0.12",
     "@magic-themes/docs": "0.0.15",
-    "@magic/core": "0.0.165",
-    "@magic/format": "0.0.83",
-    "@magic/lint": "0.0.7",
-    "@magic/test": "0.3.63",
+    "@magic/core": "0.0.166",
+    "@magic/format": "0.0.86",
+    "@magic/lint": "0.0.9",
+    "@magic/test": "0.3.66",
     "typescript": "npm:@typescript/typescript6"
   },
   "engines": {
