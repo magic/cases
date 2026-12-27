@@ -57,10 +57,10 @@
     "@magic-modules/pre": "0.0.12",
     "@magic-themes/docs": "0.0.15",
     "@magic/core": "0.0.166",
-    "@magic/format": "0.0.86",
-    "@magic/lint": "0.0.9",
-    "@magic/test": "0.3.66",
-    "typescript": "npm:@typescript/typescript6"
+    "@magic/format": "0.0.88",
+    "@magic/lint": "0.0.11",
+    "@magic/test": "0.3.73",
+    "typescript": "7.1.2"
   },
   "engines": {
     "node": ">=14.15.4"
